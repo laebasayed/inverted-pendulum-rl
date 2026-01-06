@@ -1,0 +1,12 @@
+# Versions available in January 2026, when this project was written.
+# Verified on Python 3.12: training and evaluation both run.
+numpy==2.4.2
+gymnasium==1.2.3
+stable-baselines3==2.7.0
+torch==2.10.0
+matplotlib==3.10.8
+pillow==11.3.0
+imageio==2.37.2
+imageio-ffmpeg==0.6.0
+tqdm==4.67.1
+rich==14.2.0
